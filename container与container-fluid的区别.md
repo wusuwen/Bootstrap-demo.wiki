@@ -1,0 +1,4 @@
+.container类用于固定宽度并支持响应式布局（使用媒体查询来设置响应式的宽度变化）
+.container-fluid类用于100%宽度，占据全部视口
+container 类和container-fluid类的区别体现在是否有随视口宽度改变的margin存在。 
+container类所谓的自适应也是通过margin的改变来完成，container-fluid类的百分百宽度是指在固有的15px的padding前提下宽度总是当前视口的宽度。
